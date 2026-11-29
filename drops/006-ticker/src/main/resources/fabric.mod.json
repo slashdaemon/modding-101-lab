@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "m101_ticker",
+  "version": "${version}",
+  "name": "Modding 101 Lab 006: Ticks",
+  "description": "/m101 countdown <seconds>: a countdown on everyone's action bar, driven by server ticks.",
+  "authors": ["The Block Academy"],
+  "contact": { "homepage": "https://theblock.academy" },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.blockacademy.lab.ticker.TickerMod"]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

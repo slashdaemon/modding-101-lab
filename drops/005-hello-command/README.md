@@ -19,4 +19,13 @@ Tab-completion shows the tree as you type.
 **Change it.** Add `/m101 hello <name> <times>` that greets the name that many times (1 to 5).
 (Hint: `IntegerArgumentType.integer(1, 5)`.)
 
-_The solution opens the next Lab._
+**Solution** (opens Lab 006):
+
+```java
+.then(Commands.argument("times", IntegerArgumentType.integer(1, 5))
+        .executes(ctx -> {
+            int times = IntegerArgumentType.getInteger(ctx, "times");
+            for (int i = 0; i < times; i++) hello(ctx.getSource(), StringArgumentType.getString(ctx, "name"));
+            return times;
+        }))
+```
