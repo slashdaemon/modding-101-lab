@@ -18,4 +18,5 @@ every player on the server.
 
 **Change it.** Play a sound on "Go!". (Hint: `player.playNotifySound(SoundEvents.NOTE_BLOCK_BELL.value(), SoundSource.MASTER, 1f, 1f)`.)
 
-_The solution opens the next Lab._
+**Solution** (opens Lab 007): in the player loop, `if (shown.equals("Go!")) player.playNotifySound(...)` with
+the call from the hint.

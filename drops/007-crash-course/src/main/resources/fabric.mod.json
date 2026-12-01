@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "m101_crash_course",
+  "version": "${version}",
+  "name": "Modding 101 Lab 007: Crash course",
+  "description": "/m101 crash breaks the game on purpose, so you can practise reading a crash report.",
+  "authors": ["The Block Academy"],
+  "contact": { "homepage": "https://theblock.academy" },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.blockacademy.lab.crashcourse.CrashCourseMod"]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

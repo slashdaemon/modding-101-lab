@@ -22,6 +22,7 @@ a Mac. You don't need to install Java yourself.
 | [Lab 004 · Bug hunt: the side that crashed](drops/004-sides-bug) | Bug hunt: works in singleplayer, crashes the dedicated server |
 | [Lab 005 · Commands](drops/005-hello-command) | Brigadier commands: literals, arguments, permissions |
 | [Lab 006 · Ticks](drops/006-ticker) | Server ticks (20 per second), END_SERVER_TICK, action bar messages |
+| [Lab 007 · Crash course](drops/007-crash-course) | Reading crash reports and logs; checksums |
 
 ## Using a Lab
 
